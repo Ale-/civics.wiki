@@ -4,13 +4,6 @@ Civics
 Models
 ------
 
-### City
-Data to be created. Let's start with only the two basic fields, name and ubication in the map. Let's make it grow from that.
-
-**Fields**
-* Name. 
-* Latlon.
-
 ### Initiative
 Existing data, stored in a csv file, exported from cartoDB. 
 
@@ -26,20 +19,25 @@ Descriptive:
 * _ini_mail_, _ini_id_. Email columns. 
 
 Related to location:
+* _city_. Name of city.	
 * _state_. Country, can be discarded and displaced to _City_ model.
-* _literal_. Postal address.	
-* _the_geom_.	
-* lon	
-* lat	
-* ini_addres	
-* distrito	
-* city	
-
+* _literal_, _ini_addres_. Postal address.	
+* _distrito_. Sometimes a full address, sometimes other things. -_-
+* lon. Longitude.
+* lat. Latitude.	
+	
 Idiosincratic and discardable:
 * _column_1474891333639_. Empty, can be discarded.
-* _cartodb_id_. Idisioncratic, can be discarded
-* _updated_at_. Ask.	
-* _created_at_. Ask.
+* _the_geom_. Idisioncratic way of storing geometry in cartoDB. Not necessary, can be discarded.
+* _cartodb_id_. Idisioncratic, can be discarded.
+* _updated_at_. Empty in most cases. Can be discarded.
+* _created_at_. Empty in most cases. Can be discarded.
 
+### City
+Data to be created. Let's start with a minimum number of fields. Let's make it grow from that.
+
+**Fields**
+* Name. 
+* Latlon.
 
 
