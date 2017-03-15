@@ -91,6 +91,7 @@ Lista de posibles valores que puede tener el tipo de espacio donde se desarrolla
 * **Otros**
 
 #### Agent
+Lista de posibles valores que puede tener el tipo de agente impulsor de la iniciativa (atributo *ini_agent* de la tabla *iniciativas*)
 
 * **Administración Pública**
 * **Asambleas Populares, Mareas, Plataformas y Grupos de Trabajo**
