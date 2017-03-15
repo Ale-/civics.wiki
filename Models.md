@@ -1,6 +1,8 @@
 Page to contain all the information referred to Django models and migrations from existent data.
 
-## Initiative
+## Models
+
+### Initiative
 Existing data, stored in a csv file, exported from cartoDB. 
 
 **Existing columns in the table**
@@ -29,7 +31,7 @@ Idiosincratic and discardable:
 * _updated_at_. Empty in most cases. Can be discarded.
 * _created_at_. Empty in most cases. Can be discarded.
 
-## City
+### City
 Data to be created. Let's start with a minimum number of fields. Let's make it grow from that.
 
 **Fields**
